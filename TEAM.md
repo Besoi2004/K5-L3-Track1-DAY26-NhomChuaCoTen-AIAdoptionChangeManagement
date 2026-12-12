@@ -30,7 +30,9 @@
   - Soạn prompt W2 trả bảng *tên yêu cầu ↔ tên đang có*, chạy thử 2 lượt (một repo đúng, một repo cài lỗi tên file) và vá một kẽ hở phát hiện được.
   - Dùng Claude Code để soạn nháp các phần trên, chạy thử prompt và đối chiếu ngưỡng giữa memo với dashboard.
 - **Minh chứng:** [dashboard-v2.md](report/dashboard-v2.md) cột Can thiệp ở §3, §4, §6 · commit của `hhuydaugg` trong repo nhóm.
-- **Điều đã học:** …
+- **Điều đã học:**
+  - Chia việc cho AI không chỉ là hỏi AI làm được gì, mà là hỏi ai chịu hậu quả khi AI sai. AI lấy danh sách file và lập bảng được, nhưng kết luận "Đạt" phải do người nộp giữ, vì người nộp là người mất điểm.
+  - Kết luận đúng chưa có nghĩa là quy trình đúng. Khi chạy thử prompt kiểm repo, AI kết luận đúng cả 2 lượt, nhưng ở một lượt nó tự lấy thông tin từ repo khác khi lệnh bị lỗi. Nếu chỉ nhìn kết luận thì tôi đã bỏ qua lỗi này.
 
 ### VuGiaLinh-2A202603677
 
