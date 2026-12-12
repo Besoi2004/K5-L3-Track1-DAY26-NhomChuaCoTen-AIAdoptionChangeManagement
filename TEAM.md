@@ -23,8 +23,13 @@
 
 ### NguyenHoangHuy-2A202603410
 
-- **Công việc đã làm:** …
-- **Minh chứng:** …
+- **Công việc đã làm:**
+  - Viết workflow trước/sau cho W1 và W2, nêu lý do giữ nguyên W3: từng bước, phân vai người–AI theo Mollick, bàn giao có người nhận và thời hạn, đường lui, kiểm soát ở ba thời điểm và ba ca kiểm thử (§4).
+  - Điền cột Can thiệp của `A1`, `A2` trong Khối A, khớp với người phụ trách và điều kiện hoàn thành trong memo.
+  - Viết lộ trình 30–60–90 ngày, dùng đúng ngưỡng M1–M5 của Linh ở §5 và §7 (§6).
+  - Soạn prompt W2 trả bảng *tên yêu cầu ↔ tên đang có*, chạy thử 2 lượt (một repo đúng, một repo cài lỗi tên file) và vá một kẽ hở phát hiện được.
+  - Dùng Claude Code để soạn nháp các phần trên, chạy thử prompt và đối chiếu ngưỡng giữa memo với dashboard.
+- **Minh chứng:** [dashboard-v2.md](report/dashboard-v2.md) cột Can thiệp ở §3, §4, §6 · commit của `hhuydaugg` trong repo nhóm.
 - **Điều đã học:** …
 
 ### VuGiaLinh-2A202603677
