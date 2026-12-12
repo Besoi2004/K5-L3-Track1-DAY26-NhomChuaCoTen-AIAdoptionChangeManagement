@@ -1,6 +1,6 @@
 # Memo quyết định
 
-> *Người viết: Nguyễn Gia Linh · Người đối chiếu với dashboard: Nguyễn Hoàng Huy · Người phản biện chéo: Nguyễn Huy Tấn* · phút 100–120 · M1, M2
+> *Người viết: Vũ Gia Linh · Người đối chiếu với dashboard: Nguyễn Hoàng Huy · Người phản biện chéo: Nguyễn Huy Tấn* · phút 100–120 · M1, M2
 > Phạm vi, mã `A#`/`M#`, ngưỡng và kết luận phải khớp [dashboard-v2.md](dashboard-v2.md). Hướng dẫn: [docs/06](../docs/06-memo-va-nop-bai.md).
 
 ## Quyết định: Tiếp tục / Sửa / Dừng
