@@ -17,9 +17,18 @@
 
 ### NguyenHuyTan-2A202603925
 
-- **Công việc đã làm:** …
-- **Minh chứng:** … *(mục trong dashboard/memo hoặc commit)*
-- **Điều đã học:** …
+- **Công việc đã làm:**
+  - Dựng khung `report/dashboard-v2.md`, `report/decision-memo.md`, gắn link bài nộp vào README, chia phần phụ trách và quy ước mã chung `W#`/`A#`/`M#` để ba người làm song song mà không sửa đè lên nhau.
+  - Chọn dùng tiếp case của nhóm từ Day17/Day19 (P01–P03) và khóa phạm vi vào đúng một chức năng AI: kiểm tên repo, tên file trước khi nộp. Định nghĩa đơn vị quan sát là "một lượt nộp", kèm quy tắc đưa vào và loại ra (§1).
+  - Quét năm vùng, lấy bằng chứng từ phỏng vấn Day17 và test Day19. Chọn Chuỗi kiểm soát tin cậy cho `A1`, Readiness Check cho `A2`, và ghi lý do không dùng ADKAR (§2).
+  - Viết nguyên nhân gốc `A1`, `A2` trong Khối A, ghi kèm hạn chế của bằng chứng và chỗ chưa chắc (§3).
+  - Làm QA §8 và phản biện chéo memo: lần A1 → M3 → §7 → memo, sửa một chỗ trong memo mô tả bước duyệt chưa khớp với TO-BE W2.
+  - Dùng Claude Code để soạn nháp các phần trên, rồi tự đối chiếu với repo Day17/Day19.
+- **Minh chứng:** commit `6e49b6b`, `7ada1a9` · [dashboard-v2.md](report/dashboard-v2.md) §1, §2, cột `A#` và Framework ở §3, §8.
+- **Điều đã học:**
+  - Triệu chứng "dùng AI mà vẫn kiểm tay" và "lỗi vẫn lọt" trông như hai vấn đề ngược nhau, nhưng có chung một nguyên nhân: thiếu lớp xác minh ở bước có đầu ra AI. Lần theo chuỗi kiểm soát giúp nhóm đặt can thiệp vào bước duyệt thay vì kết luận vội là "cần đào tạo thêm".
+  - Phải kiểm tra điều kiện nền trước: nếu yêu cầu đưa cho AI đã sai thì AI vẫn trả "Đạt" một cách nhất quán, và quy trình duyệt tốt đến đâu cũng không cứu được.
+  - Một bằng chứng từ 1/3 người chỉ đủ để đặt giả thuyết. Ghi rõ "chưa chắc" và kế hoạch kiểm thêm thì trung thực hơn, và khiến quyết định "Sửa có điều kiện" có căn cứ hơn.
 
 ### NguyenHoangHuy-2A202603410
 

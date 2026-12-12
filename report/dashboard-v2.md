@@ -193,9 +193,11 @@ Ngày 0 là 12/12/2026. Ngưỡng lấy nguyên từ §5 và §7.
 
 ## 8. QA trước khi nộp · *Phụ trách: Nguyễn Huy Tấn* · phút 100–120
 
-- [ ] Mỗi `A#` nối với ít nhất một `M#`, và mọi `M#` được nhắc đều có trong Khối B.
-- [ ] Có cả chỉ số cấp sản phẩm và cấp workflow.
-- [ ] Không có số giả. Mọi số đều có đơn vị, mẫu số, kỳ đo và trạng thái đã đo / chưa đo.
-- [ ] Mọi điểm bàn giao đều có người nhận và đường lui.
-- [ ] Không có tên người hoặc dữ liệu chưa ẩn danh.
-- [ ] Phản biện chéo: chọn ngẫu nhiên một dòng `A#`, lần sang `M#` rồi sang memo, đi liền mạch không bị đứt.
+- [x] Mỗi `A#` nối với ít nhất một `M#`, và mọi `M#` được nhắc đều có trong Khối B. *A1 → M1, M2, M3, M4 · A2 → M5, M2. Khối B có đủ M1–M5, không có `M#` nào đứng riêng.*
+- [x] Có cả chỉ số cấp sản phẩm và cấp workflow. *M1 cấp sản phẩm, M2–M5 cấp workflow.*
+- [x] Không có số giả. Mọi số đều có đơn vị, mẫu số, kỳ đo và trạng thái đã đo / chưa đo. *Mọi baseline ghi "Chưa đo" kèm người đo, cách đo, ngày dự kiến. Số từ Day17/Day19 ghi rõ là tham khảo hoặc tự ước lượng. Quan sát 2/8 repo ở W1 có ghi hạn chế. Các hạn giờ bàn giao ghi rõ là đề xuất chưa chạy thật.*
+- [x] Mọi điểm bàn giao đều có người nhận và đường lui. *W1: Tấn → học viên, Tấn → TA. W2: AI → người duyệt, người duyệt → Tấn. Mỗi điểm có hạn và cách xử lý khi quá hạn. W3 giữ nguyên: thời gian TA xử lý đơn chưa biết và đã ghi việc cần hỏi.*
+- [x] Không có tên người hoặc dữ liệu chưa ẩn danh. *Tester chỉ gọi bằng P01–P03. Tên trong dashboard chỉ là thành viên nhóm, ghi với vai trò người phụ trách. Câu trích không có tên người hay MSHV thật.*
+- [x] Phản biện chéo: chọn ngẫu nhiên một dòng `A#`, lần sang `M#` rồi sang memo, đi liền mạch không bị đứt. *Đã thử với A1 → M3 (≥ 5/6 · Sửa 3–4/6 · Dừng ≤ 2/6) → §7 → memo §3–§4, ngưỡng khớp nhau. Đã sửa một chỗ lệch trong memo §3: cách người duyệt đánh dấu nay khớp với bước 3 của TO-BE W2 (đánh dấu mọi dòng trước khi đọc kết luận của AI).*
+
+*QA và phản biện chéo: Nguyễn Huy Tấn, 12/12/2026.*

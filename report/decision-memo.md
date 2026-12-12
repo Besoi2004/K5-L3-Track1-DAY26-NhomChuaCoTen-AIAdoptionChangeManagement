@@ -25,7 +25,7 @@ Học viên K5 Track 1 nộp lab bằng link GitHub bị ảnh hưởng ở **W2
 ## 3. Can thiệp chính
 
 1. **Checklist nộp bài chuẩn cho mỗi lab** (xử lý A2). Người phụ trách: Nguyễn Huy Tấn. Mỗi checklist đối chiếu LMS với README, ghi rõ chỗ lệch và có TA xác nhận, rồi được dùng làm đầu vào duy nhất cho cả AI lẫn người. *Hoàn thành khi:* mọi lab trong pilot có checklist trước khi học viên bắt đầu W2 (M5 = 100%).
-2. **Bước duyệt có đối chiếu ở W2** (xử lý A1). Người phụ trách: Nguyễn Hoàng Huy, chi tiết TO-BE ở §4 của dashboard. AI phải trả bảng *tên yêu cầu ↔ tên đang có* cho từng mục của checklist. Người duyệt tick xác nhận từng dòng có khác biệt rồi mới được kết luận "Đạt". *Hoàn thành khi:* quy trình và prompt được chốt, và test M3 đạt ≥ 5/6 phiên.
+2. **Bước duyệt có đối chiếu ở W2** (xử lý A1). Người phụ trách: Nguyễn Hoàng Huy, chi tiết TO-BE ở §4 của dashboard. AI phải trả bảng *tên yêu cầu ↔ tên đang có* cho từng mục của checklist. Người duyệt tự đánh dấu *giống / khác* cho mọi dòng trước khi đọc kết luận của AI. Còn dòng *khác* chưa xử lý thì không được ghi "Đạt". *Hoàn thành khi:* quy trình và prompt được chốt, và test M3 đạt ≥ 5/6 phiên.
 
 ## 4. Căn cứ quyết định
 
