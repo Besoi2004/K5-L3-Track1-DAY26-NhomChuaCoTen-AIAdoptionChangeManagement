@@ -29,6 +29,15 @@
 
 ### VuGiaLinh-2A202603677
 
-- **Công việc đã làm:** …
-- **Minh chứng:** …
-- **Điều đã học:** …
+- **Công việc đã làm:**
+  - Đọc phần phạm vi, chẩn đoán và Khối A của Tấn để đặt chỉ số đúng nguyên nhân gốc. Nối A1 với M3, M2, M1, M4 và A2 với M5, M2.
+  - Xây Khối B với 5 chỉ số: M1 cấp sản phẩm (tỉ lệ AI thô bỏ sót lỗi), M2–M5 cấp workflow (lỗi lọt tới lúc nộp, người duyệt chặn được kết luận sai, thời gian kiểm, checklist chuẩn). Mỗi chỉ số có công thức `x/n`, kế hoạch đo baseline (ghi rõ "Chưa đo", không dùng số Day19 làm baseline), target, ngưỡng, owner và hành động khi xấu.
+  - Viết luật quyết định §7 gồm Dừng / Sửa / Tiếp tục / Mở rộng, có mốc 30–60–90 ngày và thứ tự ưu tiên khi chỉ số trái chiều.
+  - Viết decision memo với quyết định "Sửa, có điều kiện vì chưa đo" và bảng việc tiếp theo có người làm, hạn, cách kiểm lại.
+  - Dùng Claude Code để soạn nháp các phần trên, sau đó rà lại và push lên repo nhóm.
+- **Minh chứng:** commit `d0630a7` · [dashboard-v2.md](report/dashboard-v2.md) cột `M#` Khối A, §5 Khối B, §7 · [decision-memo.md](report/decision-memo.md).
+- **Điều đã học:**
+  - Lượt dùng AI tăng không chứng minh được cách làm việc đã thay đổi. Cần đo chất lượng đầu ra (lỗi lọt, lỗi bị chặn), không chỉ đo việc có dùng hay không.
+  - Phải tách đầu ra AI thô (M1) khỏi đầu ra đã qua người duyệt (M3). Có như vậy mới biết lỗi đến từ AI hay từ bước duyệt.
+  - Chưa có dữ liệu thì không được tuyên bố đạt. Ghi "Chưa đo" kèm kế hoạch đo, và quyết định khi đó chỉ là đề xuất có điều kiện.
+  - Với mẫu nhỏ nên đặt ngưỡng bằng số đếm `x/n` thay vì %, và chất lượng/rủi ro phải được ưu tiên hơn tốc độ khi chỉ số trái chiều.
